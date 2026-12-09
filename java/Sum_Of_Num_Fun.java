@@ -11,5 +11,6 @@ public class Sum_Of_Num_Fun {
         System.out.println(Sum(100, 8));
         System.out.println(Sum(99, 55));
         System.out.println(Sum(11, 10, 12));
+        System.out.println(Sum(100, 999));
     }
 }
